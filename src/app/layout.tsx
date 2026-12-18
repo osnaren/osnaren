@@ -50,17 +50,13 @@ export const metadata: Metadata = {
   creator: site.name,
   openGraph: {
     type: 'website',
-    url: site.domain,
+    url: './',
     siteName: site.handle,
-    title: 'Obuli Sai Naren — Frontend Engineer',
-    description: site.description,
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
     creator: '@osnaren',
-    title: 'Obuli Sai Naren — Frontend Engineer',
-    description: site.description,
   },
   robots: { index: true, follow: true },
   icons: {
